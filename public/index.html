@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Genius Teste – Início</title>
+<link rel="icon" href="/favicon.svg" />
+<link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+<div class="container">
+<nav class="nav">
+<div class="brand">
+<img src="/favicon.svg" alt="logo" />
+<span>GeniusLab</span>
+</div>
+<div>
+<a href="/about.html">Sobre</a>
+<a href="/contact.html">Contato</a>
+</div>
+</nav>
+
+
+<section class="hero">
+<div class="card">
+<span class="badge">Avaliação rápida • 3 min</span>
+<h1 class="h1">Teste seu potencial com uma avaliação de QI moderna.</h1>
+<p class="p">Interação dinâmica, feedback imediato e um relatório final bonito. Libere o relatório completo por apenas <strong>R$ 3,00</strong>.</p>
+<a class="cta" href="/quiz.html">Iniciar Teste</a>
+<div class="stat">
+<div class="kpi"><div class="v">10</div><div class="l">Perguntas</div></div>
+<div class="kpi"><div class="v">3min</div><div class="l">Duração média</div></div>
+<div class="kpi"><div class="v">BRL 3</div><div class="l">Preço do relatório</div></div>
+</div>
+</div>
+<div class="card">
+<h3 style="margin-top:0">Como funciona</h3>
+<ol>
+<li>Responda 10 questões adaptativas.</li>
+<li>Veja seu resumo.</li>
+<li>Pague R$ 3,00 para liberar o relatório completo e certificado.</li>
+</ol>
+<p class="notice">Aceitamos cartão via Stripe. Ambiente seguro e criptografado.</p>
+</div>
+</section>
+
+
+<footer class="footer">© <span id="y"></span> GeniusLab. Todos os direitos reservados.</footer>
+</div>
+<script>
+document.getElementById('y').textContent = new Date().getFullYear();
+</script>
+</body>
+</html>

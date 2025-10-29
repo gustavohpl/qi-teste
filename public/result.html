@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Genius Teste – Resultado</title>
+<link rel="icon" href="/favicon.svg" />
+<link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+<div class="wrap">
+<a class="link" href="/">← Início</a>
+<h2>Seu resultado</h2>
+<div class="card">
+<p id="summary"></p>
+<label style="display:block; margin:12px 0 6px;">E-mail (para enviar o certificado):</label>
+<input id="email" type="email" placeholder="voce@exemplo.com" style="width:100%; padding:12px; border-radius:12px; border:1px solid rgba(255,255,255,0.15); background:rgba(255,255,255,0.05); color:#fff;" />
+<div style="display:flex; gap:10px; margin-top:12px;">
+<button class="btn" id="pay">Liberar relatório completo (R$ 3,00)</button>
+<a class="btn secondary" href="/quiz.html">Refazer</a>
+</div>
+<p class="notice">Pagamento processado pelo Stripe. Você será redirecionado ao checkout seguro.</p>
+</div>
+</div>
+<script src="/app.js"></script>
+</body>
+</html>
